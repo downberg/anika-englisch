@@ -1,0 +1,20 @@
+{
+  "name": "TeflQuest – TEFL Theory lernen",
+  "short_name": "TeflQuest",
+  "description": "Lerne den gesamten Stoff von ISLA 2 / TEFL Theory spielerisch und bereite dich auf die Klausur vor.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080b14",
+  "theme_color": "#080b14",
+  "lang": "de",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
